@@ -1,0 +1,890 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AlgorySoft — India's premier B2B web solutions partner. Pre-built templates and custom development for E-Commerce, ERP, Hospital Management, SaaS, and more.">
+  <title>AlgorySoft | Stunning Web That Grows Your Business Online</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS v3 CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['Syne', 'sans-serif'],
+            body: ['"DM Sans"', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="font-body antialiased">
+
+  <!-- ========== TOPBAR ========== -->
+  <div class="topbar" role="banner">
+    <div class="topbar__inner container-wide">
+      <div class="topbar__left">
+        <svg class="topbar__icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/>
+        </svg>
+        <span>Mon-Sat: 9:30 AM to 6:30 PM</span>
+      </div>
+      <div class="topbar__right">
+        <a href="tel:+917899533525" class="topbar__phone">
+          <svg class="topbar__icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          <span>+91 78995 33525</span>
+        </a>
+        <a href="https://wa.me/917899533525" class="topbar__whatsapp" target="_blank" rel="noopener noreferrer">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+          </svg>
+          WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== HEADER / NAV ========== -->
+  <header class="site-header" id="site-header">
+    <div class="site-header__inner container-wide">
+      <a href="#home" class="logo" aria-label="AlgorySoft Home">
+        <svg class="logo__icon" width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <circle cx="16" cy="16" r="4" fill="currentColor"/>
+          <circle cx="16" cy="6" r="3" fill="currentColor" opacity="0.7"/>
+          <circle cx="24" cy="12" r="3" fill="currentColor" opacity="0.5"/>
+          <circle cx="22" cy="22" r="3" fill="currentColor" opacity="0.6"/>
+          <circle cx="8" cy="20" r="3" fill="currentColor" opacity="0.4"/>
+          <line x1="16" y1="12" x2="16" y2="10" stroke="currentColor" stroke-width="1.5" opacity="0.5"/>
+          <line x1="18" y1="14" x2="22" y2="13" stroke="currentColor" stroke-width="1.5" opacity="0.5"/>
+        </svg>
+        <span class="logo__text">AlgorySoft</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <ul class="main-nav__list">
+          <li><a href="#home" class="main-nav__link">Home</a></li>
+          <li class="main-nav__item--dropdown">
+            <a href="#categories" class="main-nav__link main-nav__link--dropdown">
+              Categories
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+            </a>
+            <div class="mega-menu" role="menu">
+              <div class="mega-menu__grid">
+                <a href="#categories" class="mega-menu__item" role="menuitem">
+                  <span class="mega-menu__icon-wrap"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg></span>
+                  <span class="mega-menu__label">Business</span>
+                  <span class="mega-menu__count">24 solutions</span>
+                </a>
+                <a href="#categories" class="mega-menu__item" role="menuitem">
+                  <span class="mega-menu__icon-wrap"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2v20M2 12h20"/><circle cx="12" cy="12" r="4"/></svg></span>
+                  <span class="mega-menu__label">Management</span>
+                  <span class="mega-menu__count">18 solutions</span>
+                </a>
+                <a href="#categories" class="mega-menu__item" role="menuitem">
+                  <span class="mega-menu__icon-wrap"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6.5 6.5h11v11h-11z"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/></svg></span>
+                  <span class="mega-menu__label">Gym</span>
+                  <span class="mega-menu__count">12 solutions</span>
+                </a>
+                <a href="#categories" class="mega-menu__item" role="menuitem">
+                  <span class="mega-menu__icon-wrap"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 21h18M5 21V7l7-4 7 4v14"/><path d="M9 21v-6h6v6"/></svg></span>
+                  <span class="mega-menu__label">Real Estate</span>
+                  <span class="mega-menu__count">15 solutions</span>
+                </a>
+                <a href="#categories" class="mega-menu__item" role="menuitem">
+                  <span class="mega-menu__icon-wrap"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2l8 4v6c0 5-3.5 9.5-8 10-4.5-.5-8-5-8-10V6l8-4z"/><path d="M12 8v8M8 12h8"/></svg></span>
+                  <span class="mega-menu__label">Hospital</span>
+                  <span class="mega-menu__count">10 solutions</span>
+                </a>
+                <a href="#categories" class="mega-menu__item" role="menuitem">
+                  <span class="mega-menu__icon-wrap"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></span>
+                  <span class="mega-menu__label">Social Cause</span>
+                  <span class="mega-menu__count">8 solutions</span>
+                </a>
+                <a href="#categories" class="mega-menu__item" role="menuitem">
+                  <span class="mega-menu__icon-wrap"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg></span>
+                  <span class="mega-menu__label">Ecommerce</span>
+                  <span class="mega-menu__count">22 solutions</span>
+                </a>
+                <a href="#categories" class="mega-menu__item" role="menuitem">
+                  <span class="mega-menu__icon-wrap"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16v16H4z"/><path d="M4 9h16M9 4v16"/></svg></span>
+                  <span class="mega-menu__label">ERP</span>
+                  <span class="mega-menu__count">14 solutions</span>
+                </a>
+              </div>
+            </div>
+          </li>
+          <li><a href="#projects" class="main-nav__link">Projects</a></li>
+          <li><a href="#about" class="main-nav__link">About</a></li>
+          <li><a href="#careers" class="main-nav__link">Careers</a></li>
+          <li><a href="#contact" class="main-nav__link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="currency-toggle" aria-label="Toggle currency between INR and USD">
+          <span class="currency-toggle__active">INR</span>
+          <span class="currency-toggle__sep">/</span>
+          <span>USD</span>
+        </button>
+        <button type="button" class="icon-btn" aria-label="Search">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+        </button>
+        <button type="button" class="icon-btn" aria-label="Wishlist">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+        </button>
+        <button type="button" class="icon-btn" aria-label="Cart">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+        </button>
+        <a href="#contact" class="btn btn--ghost btn--sm">Login</a>
+        <a href="#contact" class="btn btn--primary btn--sm">Register</a>
+        <button type="button" class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile drawer -->
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <div class="mobile-drawer__overlay" id="drawer-overlay"></div>
+    <nav class="mobile-drawer__panel" aria-label="Mobile navigation">
+      <button type="button" class="mobile-drawer__close" id="drawer-close" aria-label="Close menu">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
+      <ul class="mobile-drawer__links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#categories">Categories</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#about">About</a></li>
+        <li><a href="#careers">Careers</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="mobile-drawer__actions">
+        <a href="#contact" class="btn btn--ghost">Login</a>
+        <a href="#contact" class="btn btn--primary">Register</a>
+      </div>
+    </nav>
+  </div>
+
+  <main>
+    <!-- ========== HERO ========== -->
+    <section class="hero" id="home">
+      <div class="hero__inner container-wide">
+        <div class="hero__content">
+          <div class="hero__kicker" data-hero-animate="badge">
+            <span class="hero__kicker-label">Trusted across India</span>
+            <span class="hero__kicker-text">India's #1 Business Web Solutions Partner</span>
+          </div>
+
+          <h1 class="hero__title">
+            <span class="hero__title-line hero__title-line--primary" data-hero-animate="title"><span class="hero__word">Stunning</span> <span class="hero__word">Web</span></span>
+            <span class="hero__title-line hero__title-line--dark" data-hero-animate="title"><span class="hero__word">That</span> <span class="hero__word">Grows</span> <span class="hero__word">Your</span></span>
+            <span class="hero__title-line hero__title-line--primary" data-hero-animate="title"><span class="hero__word">Business</span> <span class="hero__word">Online</span></span>
+          </h1>
+
+          <p class="hero__subtext" data-hero-animate="subtext">
+            Custom e-commerce stores, corporate websites, SaaS dashboards and web apps built fast, SEO-ready, and fully handed over with 1-year free support.
+          </p>
+
+          <div class="hero__pills" data-hero-animate="pills">
+            <span class="hero__pill"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>7-14 Day Delivery</span>
+            <span class="hero__pill"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>100% Custom Design</span>
+            <span class="hero__pill"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>SEO Optimised</span>
+            <span class="hero__pill"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>1-Year Free Support</span>
+          </div>
+
+          <div class="hero__ctas" data-hero-animate="ctas">
+            <a href="#projects" class="btn btn--primary btn--lg">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg>
+              Get Started
+            </a>
+            <a href="#projects" class="btn btn--ghost btn--lg">View Projects</a>
+          </div>
+        </div>
+
+        <div class="hero__visual-col">
+          <div class="hero__service-grid">
+            <!-- Service Card 1: E-Commerce -->
+            <div class="service-card">
+              <div class="service-card__header">
+                <div class="service-card__icon-wrap">
+                  <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+                </div>
+              </div>
+              <h3 class="service-card__title">E-Commerce</h3>
+              <p class="service-card__stat">16+ Live Stores</p>
+              <p class="service-card__desc">Payment gateways, inventory management, mobile checkout—built for growth.</p>
+              <a href="#projects" class="service-card__action">
+                See Examples
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </a>
+            </div>
+
+            <!-- Service Card 2: SaaS -->
+            <div class="service-card">
+              <div class="service-card__header">
+                <div class="service-card__icon-wrap">
+                  <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>
+                </div>
+              </div>
+              <h3 class="service-card__title">SaaS Apps</h3>
+              <p class="service-card__stat">12+ Dashboards</p>
+              <p class="service-card__desc">Admin panels, subscription billing, secure authentication—fully scalable.</p>
+              <a href="#projects" class="service-card__action">
+                Explore Apps
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </a>
+            </div>
+
+            <!-- Service Card 3: Custom Solutions -->
+            <div class="service-card">
+              <div class="service-card__header">
+                <div class="service-card__icon-wrap">
+                  <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                </div>
+              </div>
+              <h3 class="service-card__title">Custom Solutions</h3>
+              <p class="service-card__stat">100% Tailored</p>
+              <p class="service-card__desc">From concept to launch in 7-14 days with full source code ownership.</p>
+              <a href="#contact" class="service-card__action">
+                Start Project
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </a>
+            </div>
+
+            <!-- Service Card 4: Support & Maintenance -->
+            <div class="service-card">
+              <div class="service-card__header">
+                <div class="service-card__icon-wrap">
+                  <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                </div>
+              </div>
+              <h3 class="service-card__title">1-Year Support</h3>
+              <p class="service-card__stat">Included Free</p>
+              <p class="service-card__desc">Updates, bug fixes, and dedicated guidance to keep your site thriving.</p>
+              <a href="#projects" class="service-card__action">
+                What's Included
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CATEGORY STRIP ========== -->
+    <section class="category-strip" id="categories" aria-label="Browse categories">
+      <div class="category-strip__scroll">
+        <a href="#projects" class="category-card" data-category-card>
+          <span class="category-card__icon-wrap">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg>
+          </span>
+          <span class="category-card__name">Business</span>
+          <span class="category-card__count">24 solutions</span>
+        </a>
+        <a href="#projects" class="category-card" data-category-card>
+          <span class="category-card__icon-wrap">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2v20M2 12h20"/></svg>
+          </span>
+          <span class="category-card__name">Management</span>
+          <span class="category-card__count">18 solutions</span>
+        </a>
+        <a href="#projects" class="category-card" data-category-card>
+          <span class="category-card__icon-wrap">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6.5 6.5h11v11h-11z"/></svg>
+          </span>
+          <span class="category-card__name">Gym</span>
+          <span class="category-card__count">12 solutions</span>
+        </a>
+        <a href="#projects" class="category-card" data-category-card>
+          <span class="category-card__icon-wrap">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 21h18M5 21V7l7-4 7 4v14"/></svg>
+          </span>
+          <span class="category-card__name">Real Estate</span>
+          <span class="category-card__count">15 solutions</span>
+        </a>
+        <a href="#projects" class="category-card" data-category-card>
+          <span class="category-card__icon-wrap">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2l8 4v6c0 5-3.5 9.5-8 10-4.5-.5-8-5-8-10V6l8-4z"/></svg>
+          </span>
+          <span class="category-card__name">Hospital</span>
+          <span class="category-card__count">10 solutions</span>
+        </a>
+        <a href="#projects" class="category-card" data-category-card>
+          <span class="category-card__icon-wrap">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          </span>
+          <span class="category-card__name">Social Cause</span>
+          <span class="category-card__count">8 solutions</span>
+        </a>
+        <a href="#projects" class="category-card" data-category-card>
+          <span class="category-card__icon-wrap">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+          </span>
+          <span class="category-card__name">Ecommerce</span>
+          <span class="category-card__count">22 solutions</span>
+        </a>
+        <a href="#projects" class="category-card" data-category-card>
+          <span class="category-card__icon-wrap">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16v16H4z"/><path d="M4 9h16M9 4v16"/></svg>
+          </span>
+          <span class="category-card__name">ERP</span>
+          <span class="category-card__count">14 solutions</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ========== LATEST SOLUTIONS ========== -->
+    <section class="solutions section section--muted" id="projects">
+      <div class="container-wide">
+        <header class="section-header">
+          <div class="section-header__left">
+            <div class="section-header__badges">
+              <span class="pill pill--outline">FRESHLY LAUNCHED</span>
+              <span class="pill pill--new">NEW</span>
+            </div>
+            <h2 class="section-header__title">Latest Solutions</h2>
+          </div>
+          <a href="#projects" class="section-header__link">View All
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </header>
+
+        <div class="product-grid" data-product-grid="latest">
+          <article class="product-card" data-product-card>
+            <div class="product-card__image-wrap">
+              <img src="https://placehold.co/600x400/E8F5EE/1A6B3A?text=MediCare+Pro" alt="MediCare Pro hospital management website preview" width="600" height="400" loading="lazy">
+              <span class="product-card__badge product-card__badge--sale">-30%</span>
+              <span class="product-card__badge product-card__badge--new">NEW</span>
+            </div>
+            <div class="product-card__body">
+              <span class="product-card__category">Hospital</span>
+              <h3 class="product-card__name">MediCare Pro HMS</h3>
+              <div class="product-card__tags">
+                <span>React</span><span>Node.js</span><span>MySQL</span>
+              </div>
+              <div class="product-card__pricing">
+                <span class="product-card__original">₹89,999</span>
+                <span class="product-card__sale">₹62,999</span>
+                <span class="product-card__save">Save 30%</span>
+              </div>
+              <div class="product-card__actions">
+                <a href="#contact" class="btn btn--primary btn--block">Get This Website
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/></svg>
+                </a>
+                <button type="button" class="product-card__wishlist" aria-label="Add MediCare Pro to wishlist">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-product-card>
+            <div class="product-card__image-wrap">
+              <img src="https://placehold.co/600x400/E8F5EE/1A6B3A?text=ShopKart+360" alt="ShopKart 360 e-commerce store website preview" width="600" height="400" loading="lazy">
+              <span class="product-card__badge product-card__badge--sale">-25%</span>
+              <span class="product-card__badge product-card__badge--new">NEW</span>
+            </div>
+            <div class="product-card__body">
+              <span class="product-card__category">Ecommerce</span>
+              <h3 class="product-card__name">ShopKart 360 Store</h3>
+              <div class="product-card__tags">
+                <span>Next.js</span><span>Stripe</span><span>MongoDB</span>
+              </div>
+              <div class="product-card__pricing">
+                <span class="product-card__original">₹74,999</span>
+                <span class="product-card__sale">₹56,249</span>
+                <span class="product-card__save">Save 25%</span>
+              </div>
+              <div class="product-card__actions">
+                <a href="#contact" class="btn btn--primary btn--block">Get This Website
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/></svg>
+                </a>
+                <button type="button" class="product-card__wishlist" aria-label="Add ShopKart 360 to wishlist">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-product-card>
+            <div class="product-card__image-wrap">
+              <img src="https://placehold.co/600x400/E8F5EE/1A6B3A?text=FitPulse+Hub" alt="FitPulse Hub gym management website preview" width="600" height="400" loading="lazy">
+              <span class="product-card__badge product-card__badge--sale">-20%</span>
+              <span class="product-card__badge product-card__badge--new">NEW</span>
+            </div>
+            <div class="product-card__body">
+              <span class="product-card__category">Gym</span>
+              <h3 class="product-card__name">FitPulse Hub</h3>
+              <div class="product-card__tags">
+                <span>Vue.js</span><span>Laravel</span><span>PostgreSQL</span>
+              </div>
+              <div class="product-card__pricing">
+                <span class="product-card__original">₹54,999</span>
+                <span class="product-card__sale">₹43,999</span>
+                <span class="product-card__save">Save 20%</span>
+              </div>
+              <div class="product-card__actions">
+                <a href="#contact" class="btn btn--primary btn--block">Get This Website
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/></svg>
+                </a>
+                <button type="button" class="product-card__wishlist" aria-label="Add FitPulse Hub to wishlist">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-product-card>
+            <div class="product-card__image-wrap">
+              <img src="https://placehold.co/600x400/E8F5EE/1A6B3A?text=PropNest+CRM" alt="PropNest CRM real estate website preview" width="600" height="400" loading="lazy">
+              <span class="product-card__badge product-card__badge--sale">-35%</span>
+              <span class="product-card__badge product-card__badge--new">NEW</span>
+            </div>
+            <div class="product-card__body">
+              <span class="product-card__category">Real Estate</span>
+              <h3 class="product-card__name">PropNest CRM Suite</h3>
+              <div class="product-card__tags">
+                <span>React</span><span>Firebase</span><span>Maps API</span>
+              </div>
+              <div class="product-card__pricing">
+                <span class="product-card__original">₹99,999</span>
+                <span class="product-card__sale">₹64,999</span>
+                <span class="product-card__save">Save 35%</span>
+              </div>
+              <div class="product-card__actions">
+                <a href="#contact" class="btn btn--primary btn--block">Get This Website
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/></svg>
+                </a>
+                <button type="button" class="product-card__wishlist" aria-label="Add PropNest CRM to wishlist">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== MOST POPULAR ========== -->
+    <section class="solutions section section--white" id="popular">
+      <div class="container-wide">
+        <header class="section-header">
+          <div class="section-header__left">
+            <div class="section-header__badges section-header__badges--fire">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 23c-3.9 0-7-3.1-7-7 0-2.5 1.2-4.7 3-6.1-.5 2.2-.2 4.5 1.5 6.2 1.5-3.5 4.5-6.2 8.2-7.1-.3 2.1.5 4.2 2.2 5.6C18.5 12.5 19 9.8 17.5 7.5c2.8 1.4 4.5 4.3 4.5 7.5 0 4.4-3.6 8-8 8z"/></svg>
+              <span class="pill pill--outline">CLIENT FAVOURITES</span>
+            </div>
+            <h2 class="section-header__title">Most Popular</h2>
+          </div>
+          <a href="#popular" class="section-header__link">View All
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </header>
+
+        <div class="product-grid" data-product-grid="popular">
+          <article class="product-card" data-product-card>
+            <div class="product-card__image-wrap">
+              <img src="https://placehold.co/600x400/E8F5EE/1A6B3A?text=BizFlow+ERP" alt="BizFlow ERP business management website preview" width="600" height="400" loading="lazy">
+              <span class="product-card__badge product-card__badge--sale">-40%</span>
+            </div>
+            <div class="product-card__body">
+              <span class="product-card__category">ERP</span>
+              <h3 class="product-card__name">BizFlow ERP Suite</h3>
+              <div class="product-card__tags">
+                <span>Angular</span><span>.NET</span><span>SQL Server</span>
+              </div>
+              <div class="product-card__pricing">
+                <span class="product-card__original">₹1,49,999</span>
+                <span class="product-card__sale">₹89,999</span>
+                <span class="product-card__save">Save 40%</span>
+              </div>
+              <div class="product-card__actions">
+                <a href="#contact" class="btn btn--primary btn--block">Get This Website
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/></svg>
+                </a>
+                <button type="button" class="product-card__wishlist" aria-label="Add BizFlow ERP to wishlist">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-product-card>
+            <div class="product-card__image-wrap">
+              <img src="https://placehold.co/600x400/E8F5EE/1A6B3A?text=CloudDesk+SaaS" alt="CloudDesk SaaS dashboard website preview" width="600" height="400" loading="lazy">
+              <span class="product-card__badge product-card__badge--sale">-28%</span>
+            </div>
+            <div class="product-card__body">
+              <span class="product-card__category">SaaS Apps</span>
+              <h3 class="product-card__name">CloudDesk SaaS Panel</h3>
+              <div class="product-card__tags">
+                <span>React</span><span>GraphQL</span><span>AWS</span>
+              </div>
+              <div class="product-card__pricing">
+                <span class="product-card__original">₹1,19,999</span>
+                <span class="product-card__sale">₹86,399</span>
+                <span class="product-card__save">Save 28%</span>
+              </div>
+              <div class="product-card__actions">
+                <a href="#contact" class="btn btn--primary btn--block">Get This Website
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/></svg>
+                </a>
+                <button type="button" class="product-card__wishlist" aria-label="Add CloudDesk SaaS to wishlist">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-product-card>
+            <div class="product-card__image-wrap">
+              <img src="https://placehold.co/600x400/E8F5EE/1A6B3A?text=HopeBridge+NGO" alt="HopeBridge NGO social cause website preview" width="600" height="400" loading="lazy">
+              <span class="product-card__badge product-card__badge--sale">-22%</span>
+            </div>
+            <div class="product-card__body">
+              <span class="product-card__category">Social Cause</span>
+              <h3 class="product-card__name">HopeBridge NGO Portal</h3>
+              <div class="product-card__tags">
+                <span>WordPress</span><span>PHP</span><span>Razorpay</span>
+              </div>
+              <div class="product-card__pricing">
+                <span class="product-card__original">₹39,999</span>
+                <span class="product-card__sale">₹31,199</span>
+                <span class="product-card__save">Save 22%</span>
+              </div>
+              <div class="product-card__actions">
+                <a href="#contact" class="btn btn--primary btn--block">Get This Website
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/></svg>
+                </a>
+                <button type="button" class="product-card__wishlist" aria-label="Add HopeBridge NGO to wishlist">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-product-card>
+            <div class="product-card__image-wrap">
+              <img src="https://placehold.co/600x400/E8F5EE/1A6B3A?text=CorpEdge+Pro" alt="CorpEdge Pro corporate business website preview" width="600" height="400" loading="lazy">
+              <span class="product-card__badge product-card__badge--sale">-18%</span>
+            </div>
+            <div class="product-card__body">
+              <span class="product-card__category">Business</span>
+              <h3 class="product-card__name">CorpEdge Pro Corporate</h3>
+              <div class="product-card__tags">
+                <span>HTML5</span><span>Tailwind</span><span>GSAP</span>
+              </div>
+              <div class="product-card__pricing">
+                <span class="product-card__original">₹49,999</span>
+                <span class="product-card__sale">₹40,999</span>
+                <span class="product-card__save">Save 18%</span>
+              </div>
+              <div class="product-card__actions">
+                <a href="#contact" class="btn btn--primary btn--block">Get This Website
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/></svg>
+                </a>
+                <button type="button" class="product-card__wishlist" aria-label="Add CorpEdge Pro to wishlist">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== TESTIMONIALS ========== -->
+    <section class="testimonials section section--mint" id="testimonials" aria-label="Client testimonials">
+      <div class="container-wide">
+        <header class="testimonials__header">
+          <span class="pill pill--outline pill--with-icon">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+            Client Success Stories
+          </span>
+          <h2 class="testimonials__title">What Our <span class="text-accent">Business Clients</span> Say</h2>
+          <p class="testimonials__subtitle">Real results from real businesses across India.</p>
+        </header>
+
+        <div class="testimonials__carousel" data-testimonials-carousel>
+          <button type="button" class="testimonials__nav testimonials__nav--prev" aria-label="Previous testimonials">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
+          </button>
+
+          <div class="testimonials__viewport">
+            <div class="testimonials__track" data-testimonials-track>
+              <article class="testimonial-card" data-testimonial-card>
+                <div class="testimonial-card__stars" aria-label="5 out of 5 stars">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                </div>
+                <svg class="testimonial-card__quote" width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.583 17.321C3.553 16.227 3 15 3 13.011c0-3.5 2.457-6.637 6.03-8.188l.893 1.378c-3.335 1.804-3.987 4.145-4.247 5.621.537-.278 1.24-.375 1.929-.311 1.804.167 3.226 1.648 3.226 3.489a3.5 3.5 0 0 1-3.5 3.5c-1.073 0-2.099-.49-2.748-1.179zm10 0C13.553 16.227 13 15 13 13.011c0-3.5 2.457-6.637 6.03-8.188l.893 1.378c-3.335 1.804-3.987 4.145-4.247 5.621.537-.278 1.24-.375 1.929-.311 1.804.167 3.226 1.648 3.226 3.489a3.5 3.5 0 0 1-3.5 3.5c-1.073 0-2.099-.49-2.748-1.179z"/></svg>
+                <p class="testimonial-card__text">AlgorySoft built our complete online ordering system in 10 days. Orders doubled within the first month. Their team understood our restaurant workflow perfectly.</p>
+                <div class="testimonial-card__footer">
+                  <div class="testimonial-card__author">
+                    <span class="testimonial-card__avatar">A</span>
+                    <div>
+                      <p class="testimonial-card__name">Arjun Mehta</p>
+                      <p class="testimonial-card__role">Founder &amp; CEO, FreshBite Restaurants, Gadag</p>
+                    </div>
+                  </div>
+                  <span class="testimonial-card__verified">Verified</span>
+                </div>
+              </article>
+
+              <article class="testimonial-card" data-testimonial-card>
+                <div class="testimonial-card__stars" aria-label="5 out of 5 stars">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                </div>
+                <svg class="testimonial-card__quote" width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.583 17.321C3.553 16.227 3 15 3 13.011c0-3.5 2.457-6.637 6.03-8.188l.893 1.378c-3.335 1.804-3.987 4.145-4.247 5.621.537-.278 1.24-.375 1.929-.311 1.804.167 3.226 1.648 3.226 3.489a3.5 3.5 0 0 1-3.5 3.5c-1.073 0-2.099-.49-2.748-1.179zm10 0C13.553 16.227 13 15 13 13.011c0-3.5 2.457-6.637 6.03-8.188l.893 1.378c-3.335 1.804-3.987 4.145-4.247 5.621.537-.278 1.24-.375 1.929-.311 1.804.167 3.226 1.648 3.226 3.489a3.5 3.5 0 0 1-3.5 3.5c-1.073 0-2.099-.49-2.748-1.179z"/></svg>
+                <p class="testimonial-card__text">We needed a property listing portal fast. PropNest was live in 12 days with maps, CRM, and lead tracking. Best investment we made for our real estate firm.</p>
+                <div class="testimonial-card__footer">
+                  <div class="testimonial-card__author">
+                    <span class="testimonial-card__avatar">P</span>
+                    <div>
+                      <p class="testimonial-card__name">Priya Desai</p>
+                      <p class="testimonial-card__role">Director, Skyline Properties, Pune</p>
+                    </div>
+                  </div>
+                  <span class="testimonial-card__verified">Verified</span>
+                </div>
+              </article>
+
+              <article class="testimonial-card" data-testimonial-card>
+                <div class="testimonial-card__stars" aria-label="5 out of 5 stars">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                </div>
+                <svg class="testimonial-card__quote" width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.583 17.321C3.553 16.227 3 15 3 13.011c0-3.5 2.457-6.637 6.03-8.188l.893 1.378c-3.335 1.804-3.987 4.145-4.247 5.621.537-.278 1.24-.375 1.929-.311 1.804.167 3.226 1.648 3.226 3.489a3.5 3.5 0 0 1-3.5 3.5c-1.073 0-2.099-.49-2.748-1.179zm10 0C13.553 16.227 13 15 13 13.011c0-3.5 2.457-6.637 6.03-8.188l.893 1.378c-3.335 1.804-3.987 4.145-4.247 5.621.537-.278 1.24-.375 1.929-.311 1.804.167 3.226 1.648 3.226 3.489a3.5 3.5 0 0 1-3.5 3.5c-1.073 0-2.099-.49-2.748-1.179z"/></svg>
+                <p class="testimonial-card__text">Our hospital management portal handles appointments, billing, and patient records seamlessly. The 1-year support gave us peace of mind during launch.</p>
+                <div class="testimonial-card__footer">
+                  <div class="testimonial-card__author">
+                    <span class="testimonial-card__avatar">R</span>
+                    <div>
+                      <p class="testimonial-card__name">Dr. Rajesh Kulkarni</p>
+                      <p class="testimonial-card__role">Medical Director, CareFirst Hospital, Hubli</p>
+                    </div>
+                  </div>
+                  <span class="testimonial-card__verified">Verified</span>
+                </div>
+              </article>
+
+              <article class="testimonial-card" data-testimonial-card>
+                <div class="testimonial-card__stars" aria-label="5 out of 5 stars">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                </div>
+                <svg class="testimonial-card__quote" width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.583 17.321C3.553 16.227 3 15 3 13.011c0-3.5 2.457-6.637 6.03-8.188l.893 1.378c-3.335 1.804-3.987 4.145-4.247 5.621.537-.278 1.24-.375 1.929-.311 1.804.167 3.226 1.648 3.226 3.489a3.5 3.5 0 0 1-3.5 3.5c-1.073 0-2.099-.49-2.748-1.179zm10 0C13.553 16.227 13 15 13 13.011c0-3.5 2.457-6.637 6.03-8.188l.893 1.378c-3.335 1.804-3.987 4.145-4.247 5.621.537-.278 1.24-.375 1.929-.311 1.804.167 3.226 1.648 3.226 3.489a3.5 3.5 0 0 1-3.5 3.5c-1.073 0-2.099-.49-2.748-1.179z"/></svg>
+                <p class="testimonial-card__text">ShopKart 360 transformed our retail business. Payment integration, inventory sync, and mobile-first design helped us reach customers across Karnataka.</p>
+                <div class="testimonial-card__footer">
+                  <div class="testimonial-card__author">
+                    <span class="testimonial-card__avatar">S</span>
+                    <div>
+                      <p class="testimonial-card__name">Sneha Patil</p>
+                      <p class="testimonial-card__role">Owner, StyleCraft Boutique, Belgaum</p>
+                    </div>
+                  </div>
+                  <span class="testimonial-card__verified">Verified</span>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <button type="button" class="testimonials__nav testimonials__nav--next" aria-label="Next testimonials">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+          </button>
+        </div>
+
+        <div class="testimonials__dots" data-testimonials-dots role="tablist" aria-label="Testimonial slides"></div>
+      </div>
+    </section>
+
+    <!-- ========== TRUST BAR / STATS ========== -->
+    <section class="stats section" id="about" aria-label="Company statistics">
+      <div class="container-wide">
+        <div class="stats__grid">
+          <div class="stats__item" data-stat>
+            <span class="stats__number" data-count="50" data-suffix="+">0</span>
+            <span class="stats__label">Projects Delivered</span>
+          </div>
+          <div class="stats__item" data-stat>
+            <span class="stats__number" data-count="98" data-suffix="%">0</span>
+            <span class="stats__label">Client Satisfaction</span>
+          </div>
+          <div class="stats__item" data-stat>
+            <span class="stats__number stats__number--text" data-text="7-14">0</span>
+            <span class="stats__label">Day Turnaround</span>
+          </div>
+          <div class="stats__item" data-stat>
+            <span class="stats__number stats__number--text" data-text="1 Year">0</span>
+            <span class="stats__label">Free Support</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CTA BANNER ========== -->
+    <section class="cta-banner section" id="get-started" aria-label="Get started">
+      <div class="container-wide">
+        <div class="cta-banner__inner" data-cta-banner>
+          <div class="cta-banner__grid" aria-hidden="true"></div>
+          <div class="cta-banner__glow cta-banner__glow--left" aria-hidden="true"></div>
+          <div class="cta-banner__glow cta-banner__glow--right" aria-hidden="true"></div>
+
+          <div class="cta-banner__content">
+            <span class="cta-banner__badge">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/></svg>
+              Get Your Website Built
+            </span>
+            <h2 class="cta-banner__title">Ready to Take Your Business Online, Professionally?</h2>
+            <p class="cta-banner__text">Join 200+ businesses that trust AlgorySoft for fast, beautiful, and high-converting websites. Get a free consultation and quote today.</p>
+
+            <div class="cta-banner__actions">
+              <a href="#projects" class="btn btn--cta-primary">Browse Solutions
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+              </a>
+              <a href="#contact" class="btn btn--cta-outline">Get Free Quote</a>
+              <a href="https://wa.me/917899533525" class="btn btn--cta-whatsapp" target="_blank" rel="noopener noreferrer">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                Chat on WhatsApp
+              </a>
+            </div>
+
+            <ul class="cta-banner__trust">
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg> Secure &amp; Scalable</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg> Full Source Code</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/></svg> 1-Year Free Support</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg> SEO Optimised</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer" id="contact">
+    <div class="site-footer__main container-wide">
+      <div class="site-footer__col site-footer__col--brand" data-footer-col>
+        <a href="#home" class="logo logo--white" aria-label="AlgorySoft Home">
+          <svg class="logo__icon" width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <circle cx="16" cy="16" r="4" fill="currentColor"/>
+            <circle cx="16" cy="6" r="3" fill="currentColor" opacity="0.7"/>
+            <circle cx="24" cy="12" r="3" fill="currentColor" opacity="0.5"/>
+            <circle cx="22" cy="22" r="3" fill="currentColor" opacity="0.6"/>
+            <circle cx="8" cy="20" r="3" fill="currentColor" opacity="0.4"/>
+          </svg>
+          <span class="logo__text">AlgorySoft</span>
+        </a>
+        <p class="site-footer__tagline">Stunning Web That Grows Your Business Online</p>
+        <p class="site-footer__desc">India's premier digital solution partner for businesses.</p>
+        <div class="site-footer__social">
+          <a href="https://wa.me/917899533525" class="social-btn" aria-label="WhatsApp" target="_blank" rel="noopener noreferrer">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          </a>
+          <a href="#" class="social-btn" aria-label="Instagram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="#" class="social-btn" aria-label="LinkedIn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-12h4v2.3a4 4 0 0 1 3-1.3zM2 9h4v12H2zM4 2a2 2 0 1 1 0 4 2 2 0 0 1 0-4z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="site-footer__col" data-footer-col>
+        <h3 class="site-footer__heading">Quick Links</h3>
+        <ul class="site-footer__links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+          <li><a href="#contact">FAQ</a></li>
+        </ul>
+      </div>
+
+      <div class="site-footer__col" data-footer-col>
+        <h3 class="site-footer__heading">Top Categories</h3>
+        <ul class="site-footer__links">
+          <li><a href="#categories">Business</a></li>
+          <li><a href="#categories">Management</a></li>
+          <li><a href="#categories">Gym</a></li>
+          <li><a href="#categories">Real Estate</a></li>
+          <li><a href="#categories">Hospital</a></li>
+          <li><a href="#categories">Social Cause</a></li>
+          <li><a href="#categories">Ecommerce</a></li>
+          <li><a href="#categories">ERP</a></li>
+        </ul>
+      </div>
+
+      <div class="site-footer__col" data-footer-col>
+        <h3 class="site-footer__heading">Contact Us</h3>
+        <ul class="site-footer__contact">
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            Mon-Sat: 9:30 AM to 6:30 PM
+          </li>
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <a href="tel:+917899533525">+91 78995 33525</a>
+          </li>
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            <a href="https://wa.me/917899533525" class="site-footer__whatsapp" target="_blank" rel="noopener noreferrer">Chat Now</a>
+          </li>
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            <a href="mailto:hello@algorysoft.com">hello@algorysoft.com</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="site-footer__careers" id="careers" aria-label="Careers">
+      <div class="container-wide">
+        <p class="site-footer__careers-text">We're hiring talented developers and designers. <a href="mailto:careers@algorysoft.com">careers@algorysoft.com</a></p>
+      </div>
+    </div>
+
+    <div class="site-footer__bottom container-wide">
+      <p>&copy; 2026 AlgorySoft. All rights reserved.</p>
+      <nav class="site-footer__legal" aria-label="Legal links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms and Conditions</a>
+        <a href="#">Refund Policy</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- GSAP CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
